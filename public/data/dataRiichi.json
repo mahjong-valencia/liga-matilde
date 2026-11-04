@@ -3,7 +3,9 @@
     { "id": 1, "name": "Edgar" },
     { "id": 2, "name": "Nikolay" },
     { "id": 3, "name": "Sergio" },
-    { "id": 4, "name": "Cecilia" }
+    { "id": 4, "name": "Cecilia" },
+    { "id": 5, "name": "Raul" },
+    { "id": 6, "name": "Ana" }
   ],
 
   "games": [
@@ -65,6 +67,26 @@
         { "playerId": 1, "tp": 2, "sp": 5500 },
         { "playerId": 2, "tp": 4, "sp": 31500 },
         { "playerId": 3, "tp": 0, "sp": -28800 }
+      ]
+    },
+    {
+      "id": 7,
+      "date": "2026-10-30",
+      "results": [
+        { "playerId": 5, "tp": 4, "sp": 12500 },
+        { "playerId": 1, "tp": 1, "sp": -200 },
+        { "playerId": 6, "tp": 2, "sp": 11700 },
+        { "playerId": 3, "tp": 0, "sp": -24000 }
+      ]
+    },
+    {
+      "id": 8,
+      "date": "2026-10-30",
+      "results": [
+        { "playerId": 1, "tp": 4, "sp": 4100 },
+        { "playerId": 3, "tp": 2, "sp": 3200 },
+        { "playerId": 5, "tp": 1, "sp": -1700 },
+        { "playerId": 6, "tp": 0, "sp": -5600 }
       ]
     }
   ]
