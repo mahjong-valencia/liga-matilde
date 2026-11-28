@@ -2,13 +2,13 @@
 
 import { calculateRanking } from "./ranking.js";
 
-export function getPlayerStatistics(data, playerId) {
+export function getPlayerStatistics(data, playerId, mode = "MCR") {
 
     playerId = Number(playerId);
 
     const player = data.players.find(p => p.id === playerId);
 
-    const ranking = calculateRanking(data);
+    const ranking = calculateRanking(data, mode);
 
     const rankingPosition =
         ranking.findIndex(p => p.id === playerId) + 1;

@@ -1,6 +1,6 @@
 // src/utils/ranking.js
 
-export function calculateRanking(data) {
+export function calculateRanking(data, mode = "MCR") {
 
     const players = {};
 
@@ -39,9 +39,11 @@ export function calculateRanking(data) {
             .sort((a, b) => new Date(b.date) - new Date(a.date))
             .slice(0, 10);
 
+        // MCR: mejores partidas por TP. Riichi: mejores partidas por SP.
+
         const best7 = [...last10]
 
-            .sort((a, b) => b.tp - a.tp)
+            .sort((a, b) => mode === "Riichi" ? b.sp - a.sp : b.tp - a.tp)
 
             .slice(0, 7);
 
@@ -70,6 +72,11 @@ export function calculateRanking(data) {
     });
 
     ranking.sort((a, b) => {
+
+        // Riichi se clasifica por SP; MCR se clasifica por TP y desempata por SP.
+
+        if (mode === "Riichi")
+            return b.avgSp - a.avgSp;
 
         if (b.avgTp !== a.avgTp)
             return b.avgTp - a.avgTp;

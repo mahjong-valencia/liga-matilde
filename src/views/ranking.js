@@ -9,7 +9,7 @@ export async function Ranking() {
 
     const data = await getData(getCurrentMode());
 
-    const ranking = calculateRanking(data);
+    const ranking = calculateRanking(data, getCurrentMode());
 
     const isMCR = getCurrentMode() === "MCR";
 

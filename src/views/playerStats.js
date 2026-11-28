@@ -57,7 +57,7 @@ ${player.name}
 
 function renderPlayer(data, playerId){
 
-const stats=getPlayerStatistics(data,playerId);
+const stats=getPlayerStatistics(data,playerId,getCurrentMode());
 const isMCR = getCurrentMode() === "MCR";
 
 document.querySelector("#playerStats").innerHTML=`
