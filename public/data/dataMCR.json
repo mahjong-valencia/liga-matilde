@@ -164,9 +164,9 @@
       "date": "2026-10-23",
       "results": [
         { "playerId": 4, "tp": 4, "sp": 97 },
+        { "playerId": 14, "tp": 0, "sp": -112 },
         { "playerId": 9, "tp": 2, "sp": 67 },
-        { "playerId": 7, "tp": 1, "sp": -52 },
-        { "playerId": 14, "tp": 0, "sp": -112 }
+        { "playerId": 7, "tp": 1, "sp": -52 }
       ]
     },
     {
@@ -207,6 +207,26 @@
         { "playerId": 7, "tp": 2, "sp": 58 },
         { "playerId": 11, "tp": 1, "sp": -85 },
         { "playerId": 13, "tp": 0, "sp": -86 }
+      ]
+    },
+    {
+      "id": 20,
+      "date": "2026-12-04",
+      "results": [
+        { "playerId": 15, "tp": 1, "sp": -4 },
+        { "playerId": 12, "tp": 4, "sp": 67 },
+        { "playerId": 4, "tp": 2, "sp": 22 },
+        { "playerId": 13, "tp": 0, "sp": -85 }
+      ]
+    },
+    {
+      "id": 21,
+      "date": "2026-12-11",
+      "results": [
+        { "playerId": 3, "tp": 2, "sp": 38 },
+        { "playerId": 11, "tp": 0, "sp": -216 },
+        { "playerId": 7, "tp": 1, "sp": 9 },
+        { "playerId": 5, "tp": 4, "sp": 169 }
       ]
     }
 
