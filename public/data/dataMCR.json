@@ -228,6 +228,16 @@
         { "playerId": 7, "tp": 1, "sp": 9 },
         { "playerId": 5, "tp": 4, "sp": 169 }
       ]
+    },
+    {
+      "id": 22,
+      "date": "2026-12-18",
+      "results": [
+        { "playerId": 12, "tp": 2, "sp": 85 },
+        { "playerId": 5, "tp": 1, "sp": -254 },
+        { "playerId": 7, "tp": 0, "sp": -284 },
+        { "playerId": 2, "tp": 4, "sp": 453 }
+      ]
     }
 
   ]
